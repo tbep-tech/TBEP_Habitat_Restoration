@@ -14,7 +14,7 @@ mn <- getMNode(cn, 'urn:node:KNB')
 echoCredentials(cn)
 
 d1c <- D1Client(cn, mn)
-packageId <- "urn:uuid:cd33df16-a1ae-4715-a11f-e90eb84f04f5"
+packageId <- "urn:uuid:3443abb1-744a-47a9-8678-7f7be0b51c74"
 
 # download complete data package
 pkg <- getDataPackage(d1c, identifier = packageId, lazyLoad = FALSE, quiet = FALSE)
@@ -59,7 +59,7 @@ dtold <- xml2::xml_find_all(metadata_xml, "//temporalCoverage/rangeOfDates/endDa
 endDateXpath <- "//temporalCoverage/rangeOfDates/endDate/calendarDate"
 
 # define the new end date value
-newEndDate <- "2025-12-31"
+newEndDate <- "2026-12-31"
 
 # update the metadata using updateMetadata function
 pkg <- updateMetadata(pkg, metadataId, xpath=endDateXpath, replacement=newEndDate)
